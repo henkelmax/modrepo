@@ -106,5 +106,15 @@ const credits = [
       link: "https://github.com/KyoriPowered/adventure/blob/master/license.txt",
     },
   },
+  {
+    element: {
+      name: "commodore",
+      link: "https://github.com/lucko/commodore",
+    },
+    license: {
+      name: "MIT",
+      link: "https://github.com/lucko/commodore/blob/master/LICENSE.txt",
+    },
+  },
 ];
 </script>
