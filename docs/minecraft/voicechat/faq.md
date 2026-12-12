@@ -71,7 +71,7 @@ If you are hosting the server on your local machine or a self hosted server, tak
   },
   {
     question: "Does this work on Bedrock edition?",
-    answer: "No. Only on Java Edition. It is impossible to implement a voice chat in Bedrock Edition due to technical limitations.",
+    answer: "No. Only on Java Edition.",
   },
   {
     question: "Does this mod require something like Discord or Mumble installed?",

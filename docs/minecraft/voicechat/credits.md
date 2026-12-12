@@ -110,16 +110,6 @@ const credits = [
   },
   {
     element: {
-      name: "commodore",
-      link: "https://github.com/lucko/commodore",
-    },
-    license: {
-      name: "MIT",
-      link: "https://github.com/lucko/commodore/blob/master/LICENSE.txt",
-    },
-  },
-  {
-    element: {
       name: "Concentus",
       link: "https://github.com/lostromb/concentus",
     },
