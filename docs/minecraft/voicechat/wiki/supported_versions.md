@@ -19,6 +19,7 @@ Snapshots are generally no longer supported after a newer snapshot version is re
 
 | Minecraft Version | Loader(s)                      | Support                                        |
 | ----------------- | ------------------------------ | ---------------------------------------------- |
+| `26.4`            | Fabric, NeoForge, Forge, Quilt | <Badge type="tip" text="Actively developed" /> |
 | `26.3`            | Fabric, NeoForge, Forge, Quilt | <Badge type="tip" text="Actively developed" /> |
 | `26.2`            | Fabric, NeoForge, Forge, Quilt | <Badge type="tip" text="Actively developed" /> |
 | `26.1.2`          | Fabric, NeoForge, Forge, Quilt | <Badge type="tip" text="Actively developed" /> |
@@ -68,6 +69,8 @@ Just because a Minecraft version is supported as a plugin does not mean a mod ve
 See [compatibility](compatibility) on cross version compatibility.
 :::
 
+- `26.4`
+- `26.3`
 - `26.2`
 - `26.1.2`
 - `26.1.1`
