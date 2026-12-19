@@ -1,0 +1,17 @@
+{
+    "name": "PepeHost",
+    "lastUpdate": "2026-12-19",
+    "url": "https://pepehost.eu/en/",
+    "steps": [
+        "Open the <b>Network</b> tab on the panel, click <b>Add port</b> and note the new port number",
+        "Stop the server",
+        "Set the <code>port</code> property in the voice chat server config (<code>voicechat-server.properties</code>) to the port from the first step",
+        "Save the file and start the server"
+    ],
+    "credits": [
+        {
+            "name": "PepeHost",
+            "url": "https://pepehost.eu/en/"
+        }
+    ]
+}
