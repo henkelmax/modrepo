@@ -33,20 +33,6 @@ You can change the port in the [voice chat proxy config](proxy_config).
 
 
 ```mermaid
----
-config:
-  layout: dagre
-  look: classic
-  themeCSS: |
-    foreignObject .edgeLabel {
-      display: inline-block;
-      padding: 4px 8px;
-    }
-    foreignObject .nodeLabel {
-      display: inline-block;
-      padding: 4px 8px;
-    }
----
 graph TD
     Client[Minecraft&nbsp;client<br/>with&nbsp;voice&nbsp;chat]
 
