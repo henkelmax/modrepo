@@ -515,5 +515,12 @@ const translations = [
       link: "https://github.com/Healer1-creator",
     },
   },
+  {
+    element: { name: "Uzbek translation" },
+    name: {
+      name: "itsbilolbek",
+      link: "https://github.com/itsbilolbek",
+    },
+  },
 ];
 </script>
