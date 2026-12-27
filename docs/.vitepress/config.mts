@@ -7,6 +7,9 @@ export default defineConfig(withMermaid({
   title: 'ModRepo',
   description: 'ModRepo',
   cleanUrls: true,
+  mermaid: {
+    theme: 'classic',
+  },
   themeConfig: {
     socialLinks: [
       { icon: 'github', link: 'https://github.com/henkelmax' },

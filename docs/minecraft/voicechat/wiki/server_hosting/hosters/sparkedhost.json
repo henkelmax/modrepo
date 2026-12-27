@@ -1,15 +1,12 @@
 {
     "name": "Sparked Host",
-    "lastUpdate": "2023-03-29",
+    "lastUpdate": "2026-12-22",
     "url": "https://sparkedhost.com/",
-    "steps": [
-        "Open a port for your server under the <b>Network</b> tab on the panel",
-        "Set the <code>port</code> property in the voice chat server config to the port you chose in the previous step"
-    ],
+    "officialGuideUrl": "https://help.sparkedhost.com/en/article/how-to-use-simple-voice-chat-in-minecraft-1a5e4px/",
     "credits": [
         {
-            "name": "Harry",
-            "url": "https://discordapp.com/users/428450288668508160"
+            "name": "ROB0520",
+            "url": "https://discordapp.com/users/453850382851112962"
         }
     ]
 }
