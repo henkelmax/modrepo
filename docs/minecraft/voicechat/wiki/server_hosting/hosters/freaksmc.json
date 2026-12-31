@@ -1,18 +1,6 @@
 {
     "name": "FreaksMC",
-    "lastUpdate": "2026-12-30",
+    "lastUpdate": "2026-12-31",
     "url": "https://freaksmc.com",
-    "steps": [
-        "Install Simple Voice Chat on the server, start the server once, then stop it",
-        "In the panel, open <b>Settings</b>, then <b>Ports</b>. Pick an extra port that is not your main port and is not marked <b>Bedrock players join here (Geyser)</b>",
-        "Open <b>Files</b> and find the voice chat server config (<code>voicechat-server.properties</code>). It is in <code>plugins/voicechat</code> on Paper and Purpur, and in <code>config/voicechat</code> on Fabric, Forge and NeoForge",
-        "Set the <code>port</code> property to the port you picked and save the file. Leave <code>bind_address</code> and <code>voice_host</code> as they are",
-        "Start the server. The console should say <code>Voice chat server started at</code> followed by that port"
-    ],
-    "credits": [
-        {
-            "name": "FreaksMC",
-            "url": "https://freaksmc.com"
-        }
-    ]
+    "officialGuideUrl": "https://freaksmc.com/blog/simple-voice-chat-minecraft-server"
 }
